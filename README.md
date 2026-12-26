@@ -2,6 +2,8 @@
 
 A comprehensive full-stack pharmaceutical management application built with modern web and mobile technologies. APK Upkem provides an integrated platform for managing pharmaceutical operations, inventory, and analytics across web and mobile interfaces.
 
+**On this page** · [Use Case](#-use-case) · [Project Structure](#-project-structure) · [Getting Started](#-getting-started) · [Key Dependencies](#-key-dependencies) · [Security](#-security)
+
 ## 🎯 Use Case
 
 APK Upkem is designed for pharmaceutical businesses and healthcare organizations to:
